@@ -1,0 +1,24 @@
+.venv*/
+venv/
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+*.o
+*.egg-info/
+build/
+dist/
+_ball_tree_custom/ball_tree.cpp
+.vscode/
+.DS_Store
+
+# Local point clouds and datasets
+3D_models/
+*.ply
+*.pcd
+*.obj
+*.zip
+*.npz
+*.xyz
+!/examples/bunny_source.xyz
+!/examples/bunny_target.xyz
