@@ -4,11 +4,11 @@ Official implementation of [RotICP: A Spherical-Based Distance Algorithm for Rot
 
 RotICP aligns two 3D point clouds that differ by a rotation with unknown correspondences. It is an ICP-based method which uses a spherical-based distance measure in both the correspondence search and transformation estimation steps, which is superior for the rotation-only registration problem. The novel distance used by RotICP is:
 
-$$
+```math
 d(x,y) =
 \left|\lVert x\rVert - \lVert y\rVert\right|
 + \frac{\pi}{2}\left(1 - \frac{x^\top y}{\lVert x\rVert\,\lVert y\rVert}\right).
-$$
+```
 
 RotICP has a substantially better success rate than standard ICP in the rotation-only problem, due to its distance measure being specifically tailored to capture the "rotational closeness".
 
